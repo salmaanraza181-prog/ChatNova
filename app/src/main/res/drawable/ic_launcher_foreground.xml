@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer futuristic ChatNova bubble silhouette in Neon Emerald -->
+    <path
+        android:fillColor="#1CE86E"
+        android:pathData="M54,24 C37.4,24 24,36.8 24,52.5 C24,58.8 26.2,64.6 30,69.3 L26.5,81.5 L39.8,76.8 C44.2,78.9 49,80 54,80 C70.6,80 84,68.2 84,52.5 C84,36.8 70.6,24 54,24 Z" />
+    <!-- Inner dark core ring -->
+    <path
+        android:fillColor="#09140E"
+        android:pathData="M54,32 C66.1,32 76,41.2 76,52.5 C76,63.8 66.1,72 54,72 C41.9,72 32,63.8 32,52.5 C32,41.2 41.9,32 54,32 Z" />
+    <!-- Futuristic Nova pulse / check-spark inside bubble -->
+    <path
+        android:fillColor="#1CE86E"
+        android:pathData="M42.5,52.8 L50.2,60.2 L66.5,43.8 L70.2,47.5 L50.2,67.5 L38.8,56.5 Z" />
+</vector>

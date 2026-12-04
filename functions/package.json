@@ -1,0 +1,11 @@
+{
+  "name": "chatnova-functions",
+  "description": "Firebase Cloud Functions backend proxy for ChatNova GIF search & trending",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "firebase-functions": "^5.0.0"
+  }
+}

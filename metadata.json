@@ -1,0 +1,6 @@
+{
+  "name": "ChatNova",
+  "description": "Next-generation AI-powered messaging platform with real-time chats, groups, communities, stories, calling, and Nova AI powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
